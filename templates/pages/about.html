@@ -1,7 +1,33 @@
 {% extends "base.html" %}
-{% block title %}About Us | Django Sample Project{% endblock %}
+
+{% block title %}About Us | Django Website{% endblock %}
+
 {% block content %}
+
+<section class="hero">
     <h1>About Us</h1>
-    <p>This is a basic Django project built to demonstrate a simple multi-page website with a working contact form connected to a database.</p>
-    <p>The project uses Django's ORM, forms, and templates to keep things simple and beginner friendly.</p>
+
+    <p>
+        Welcome to our Django sample project.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Our Project</h2>
+
+    <p>
+        This website was created using Django and demonstrates
+        how a real web application can be structured using
+        templates, views, forms, models and a database.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Technologies Used</h2>
+
+    <p>
+        Django · Python · HTML · CSS · SQLite · Django ORM
+    </p>
+</section>
+
 {% endblock %}

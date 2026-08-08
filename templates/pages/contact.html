@@ -1,23 +1,36 @@
 {% extends "base.html" %}
-{% block title %}Contact Us | Django Sample Project{% endblock %}
+
+{% block title %}Contact Us | Django Website{% endblock %}
+
 {% block content %}
+
+<section class="hero">
     <h1>Contact Us</h1>
+    <p>
+        Have a question? Send us a message and we'll get back to you.
+    </p>
+</section>
+
+<div class="form-card">
 
     {% if messages %}
         {% for message in messages %}
-            <div class="success-msg">{{ message }}</div>
+            <div class="success">
+                {{ message }}
+            </div>
         {% endfor %}
     {% endif %}
 
-    <form method="post" novalidate>
+    <form method="POST">
         {% csrf_token %}
-        {% for field in form %}
-            <div>
-                <label for="{{ field.id_for_label }}">{{ field.label }}</label>
-                {{ field }}
-                {{ field.errors }}
-            </div>
-        {% endfor %}
-        <button type="submit">Submit</button>
+
+        {{ form.as_p }}
+
+        <button type="submit" class="submit-btn">
+            Submit Message
+        </button>
     </form>
+
+</div>
+
 {% endblock %}

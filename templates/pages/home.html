@@ -1,6 +1,30 @@
 {% extends "base.html" %}
-{% block title %}Home | Django Sample Project{% endblock %}
+
+{% block title %}Home | Django Website{% endblock %}
+
 {% block content %}
-    <h1>Welcome</h1>
-    <p>This is the Home page of our basic Django sample project. It has three pages: Home, About Us, and Contact Us. The Contact Us page saves your submitted details directly into the database.</p>
+
+<section class="hero">
+    <h1>Welcome to Our Django Website</h1>
+
+    <p>
+        A simple and modern website built with Django.
+    </p>
+
+    <p>
+        Explore our website to learn more about the project
+        or get in touch with us.
+    </p>
+</section>
+
+<section class="section">
+    <h2>About This Project</h2>
+
+    <p>
+        This project demonstrates a multi-section Django website
+        with templates, forms, models, database integration and
+        Django's ORM.
+    </p>
+</section>
+
 {% endblock %}
